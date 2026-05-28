@@ -1,0 +1,55 @@
+/*
+START
+
+CREATE Book class
+title
+author
+ID
+
+METHOD getDescription()
+    return book details
+
+ CREATE FictionBook class EXTENDS Book
+ genre
+
+ METHOD getDescription()
+    return book details (title, author, ID, genre
+
+ CREATE ReferenceBook class EXTENDS Book
+ editionNumber
+
+ METHOD getDescription()
+    return book details (title, author, ID, editionNumber)
+
+
+ CREATE Library class
+    bookList
+
+    METHOD AddBook(book)
+        add book to bookList
+    METHOD RemoveBook (ID)
+        remove book from bookList
+    METHOD SearchByAuthor (author)
+        for each book in booklist
+            IF book author matches given author
+                print book description
+
+
+ CREATE main program
+    create Library Object
+
+    create fiction books
+    create reference books
+
+    add books to Library
+
+    print all books
+
+    search books by author
+
+    remove one book by ID
+
+    print final book collection
+
+  END
+ */
